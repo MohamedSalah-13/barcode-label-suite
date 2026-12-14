@@ -50,7 +50,7 @@
         <zxing.version>3.5.4</zxing.version>
         <atlantafx.version>2.1.0</atlantafx.version>
         <ikonli.version>12.4.0</ikonli.version>
-        <desktop-updater.version>v0.4.0</desktop-updater.version>
+        <desktop-updater.version>v0.8.1</desktop-updater.version>
         <app-icons.version>v0.1.0</app-icons.version>
         <junit.version>5.10.3</junit.version>
 
